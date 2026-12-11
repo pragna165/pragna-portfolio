@@ -1,6 +1,6 @@
 {
-  "name": "Pragna Onteddu — Portfolio",
-  "description": "Personal portfolio website of Pragna Onteddu, B.Tech Computer Science and Engineering (AI & ML) student at REVA University.",
+  "name": "Pragna — Software Developer Portfolio",
+  "description": "Personal portfolio of Pragna, 2nd Year B.Tech CSE (AI & ML) student at REVA University, showcasing SpaceSlot, TeamConnect, 2D Graphics Editor, Hospital Scan Booking System, and Resume Analyzer.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
